@@ -37,6 +37,20 @@ Interactive object manipulation and physics simulation, including joints, collis
 
 ---
 
+### 03. Multimodal Robot Supervision — TP5
+
+Development of a mobile robot supervision system combining a graphical HUD, French voice commands, spatialized audio, and safety mechanisms.
+
+**Technologies:** Unity 6.3 · C# · Vosk · Python · UDP
+
+🎥 [Watch TP5 Demonstration](TP05-Unity-Supervision/Screenshots/demo_tp5.webm)
+
+📄 [View TP5 Report](TP05-Unity-Supervision/Documentation/Rapport_TP5_Yahya_Elkhoulati.pdf)
+
+📁 [Explore TP5 Project](TP05-Unity-Supervision/)
+
+---
+
 <div align="center">
 
 **More projects coming soon 🚀**
